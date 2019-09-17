@@ -20,9 +20,13 @@ Press Export Dump to save it as txt and open in editor of your choice
 Exported file has a number of entries that will be interesting for us - most are self explanatory.
 
 `int UsesPerTurn = -1` -1 means indefinite
+
 `UInt8 EndsTurn = 0` 0 - no, 1 - yes`
+
 `float ActionPointCost = 0 `
+
 `float WillPointCost = 3`
+
 `float AmountOfMovementToUseAsRange = 0.35` for Dash indicates how long the character moves in single use. It may have other effect for different abilities
 
 To be able to set cooldown on Dash ability, set 'int UsesPerTurn = 1'
