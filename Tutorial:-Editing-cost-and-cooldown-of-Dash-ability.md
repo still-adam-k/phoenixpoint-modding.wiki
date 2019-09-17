@@ -8,10 +8,10 @@ To change the Dash ability, we will be editing properties located inside Unity a
 Download UABE - Unity Asset Bundle Extractor (recommended 32bit version for better compatibility)
 File -> Open and locate file resources.asset in PhoenixPointBackerBuild/
 
-Click View -> Search to be able to search for relevant key . We are looking for 'MonoBehaviour Dash_AbilityDef'.
-You can also search for '*Dash_AbilityDef' or '*Dash*' ('*' is a wildcard character). Press F3 until you locate the relevant entry
+Click View -> Search to be able to search for relevant key . We are looking for `MonoBehaviour Dash_AbilityDef`.
+You can also search for `*Dash_AbilityDef` or `*Dash*` (`*` is a wildcard character). Press F3 until you locate the relevant entry
 
-Press 'View Data' to preview the asset content. It should look like this:
+Press View Data to preview the asset content. It should look like this:
 UABE will ask you if you want to load additional script data. You can safely click no for now.
 
 Press Export Dump to save it as txt and open in editor of your choice
@@ -29,7 +29,7 @@ Exported file has a number of entries that will be interesting for us - most are
 
 `float AmountOfMovementToUseAsRange = 0.35` for Dash indicates how long the character moves in single use. It may have other effect for different abilities
 
-To be able to set cooldown on Dash ability, set 'int UsesPerTurn = 1'
+To be able to set cooldown on Dash ability, set `int UsesPerTurn = 1`
 
 Save and close the file
 
