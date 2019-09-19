@@ -11,7 +11,7 @@ Unity and c# are very friendly for modding, preserving all types, hierarchy, cla
 2. Run by dnSpy.exe
 3. File -> Open _PhoenixPointBackerBuild\PhoenixPointWin64_Data\Managed\Assembly-CSharp.dll_
 4. You should see window like this. The Assembly-CSharp contains all the game specific executable code, divided by c# namespaces. You can navigate and expand each object to see it's definition and internal code.
-[dnSpy main screen](https://i.ibb.co/VvFjz8P/dn-Spy-View.png)
+![dnSpy main screen](https://i.ibb.co/VvFjz8P/dn-Spy-View.png)
 
 dnSpy will also load other libraries that would be needed to load the game. That includes, Unity libraries, 3rd party dependencies as well as standard system assemblies.
 
