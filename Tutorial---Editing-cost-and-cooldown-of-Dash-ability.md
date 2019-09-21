@@ -13,7 +13,7 @@ Download UABE - [Unity Asset Bundle Extractor](https://github.com/DerPopo/UABE) 
 
 File -> Open and locate file resources.asset in PhoenixPointBackerBuild/
 
-_Note_:this only loads a subset of asset files. For full assets list, on the file list screen set filtering to *.asset files and select all
+_Note_: to save some time, this only loads a subset of asset files. For full assets list, on the file list screen set filtering to *.asset files and select all. This might take considerably more time to load
 
 ![UABE open resource assets](https://i.ibb.co/FY9rNrz/2.png)
 
