@@ -13,6 +13,8 @@ Download UABE - [Unity Asset Bundle Extractor](https://github.com/DerPopo/UABE) 
 
 File -> Open and locate file resources.asset in PhoenixPointBackerBuild/
 
+_Note_:this only loads a subset of asset files. For full assets list, on the file list screen set filtering to *.asset files and select all
+
 ![UABE open resource assets](https://i.ibb.co/FY9rNrz/2.png)
 
 Click _View -> Search by Name_ to be able to search for relevant key . We are looking for `MonoBehaviour Dash_AbilityDef`.
