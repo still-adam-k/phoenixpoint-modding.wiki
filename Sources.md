@@ -10,3 +10,4 @@ This wiki was done thanks to bits of knowledge on these awesome sites. Maybe it 
 * https://github.com/malware-dev/MDK-SE/wiki/Advanced-debugging-with-dnSpy
 * https://github.com/0xd4d/dnSpy/wiki/Debugging-Unity-Games
 * https://forums.obsidian.net/topic/105849-tutorial-how-to-edit-assets-and-assetbundles/
+* https://wiki.nexusmods.com/index.php/Unity_modding_tools
