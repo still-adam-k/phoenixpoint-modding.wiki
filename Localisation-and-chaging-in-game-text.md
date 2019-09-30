@@ -31,7 +31,7 @@ foreach (string category in Source.GetCategories(false, null))
 }
 ```
 
-On game load texts should be updated based on your stored localization files. It should not matter if csv files are missing some content, as the content is merged (I hope ...)
+On game load texts should be updated based on your stored localization files. For some reason, even though update mode is set to Merge, it sometimes complains it cannot find keys if you don't inlcude all of them. Go figure.
 
 
 # Exprorting current localization files from game
